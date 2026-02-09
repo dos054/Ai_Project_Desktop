@@ -1,0 +1,38 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: script1
+
+  datasource:
+    primary:
+      jdbc-url: jdbc:postgresql://localhost:5432/danawa_new_db
+      username: postgres
+      password: rr020309
+      driver-class-name: org.postgresql.Driver
+    secondary:
+      jdbc-url: jdbc:postgresql://localhost:5432/danawa_db
+      username: postgres
+      password: rr020309
+      driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+python:
+  path: python
+
+similarity:
+  script:
+    path: C:/Users/comso-1407/Desktop/20260202/price_prediction_web/danawa_crawl_dataAnalysis-main/script_image1/scripts/similarity_search.py
+
+ollama:
+  base-url: http://localhost:11434
+  model: exaone3.5:7.8b

@@ -1,0 +1,752 @@
+[
+  {
+    "korean_name":"125H",
+    "english_name":"Intel Core Ultra 5 125H",
+    "cpu_mark":"20681",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"125U",
+    "english_name":"Intel Core Ultra 5 125U",
+    "cpu_mark":"17030",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"150U",
+    "english_name":"Intel Core 7 150U",
+    "cpu_mark":"14966",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"155H",
+    "english_name":"Intel Core Ultra 7 155H",
+    "cpu_mark":"24679",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"220",
+    "english_name":"Intel Core 5 220H",
+    "cpu_mark":"21192",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"225",
+    "english_name":"Intel Core Ultra 5 225F",
+    "cpu_mark":"31389",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"225F",
+    "english_name":"Intel Core Ultra 5 225F",
+    "cpu_mark":"31389",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"235",
+    "english_name":"Intel Core Ultra 5 235HX",
+    "cpu_mark":"40122",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"245",
+    "english_name":"Intel Core Ultra 5 245K",
+    "cpu_mark":"43402",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"245K",
+    "english_name":"Intel Core Ultra 5 245K",
+    "cpu_mark":"43402",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"245KF",
+    "english_name":"Intel Core Ultra 5 245KF",
+    "cpu_mark":"43326",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"255H",
+    "english_name":"Intel Core Ultra 7 255HX",
+    "cpu_mark":"49449",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"265",
+    "english_name":"Intel Core Ultra 7 265K",
+    "cpu_mark":"58718",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"265F",
+    "english_name":"Intel Core Ultra 7 265F",
+    "cpu_mark":"49582",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"265K",
+    "english_name":"Intel Core Ultra 7 265K",
+    "cpu_mark":"58718",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"265KF",
+    "english_name":"Intel Core Ultra 7 265KF",
+    "cpu_mark":"58632",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"275HX",
+    "english_name":"Intel Core Ultra 9 275HX",
+    "cpu_mark":"56103",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"285K",
+    "english_name":"Intel Core Ultra 9 285K",
+    "cpu_mark":"67428",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"3200G",
+    "english_name":"AMD Ryzen 3 3200GE",
+    "cpu_mark":"7168",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"370",
+    "english_name":"[Dual CPU] Intel Xeon Platinum 8370C @ 2.80GHz",
+    "cpu_mark":"86883",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"395",
+    "english_name":"Intel Core i9-13950HX",
+    "cpu_mark":"41034",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"4350G",
+    "english_name":"AMD Ryzen 3 PRO 4350G",
+    "cpu_mark":"10948",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"4600G",
+    "english_name":"AMD Ryzen 5 4600G",
+    "cpu_mark":"15981",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"4650G",
+    "english_name":"AMD Ryzen 5 PRO 4650G",
+    "cpu_mark":"16047",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"5300G",
+    "english_name":"AMD Ryzen 3 5300G",
+    "cpu_mark":"13066",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"5500",
+    "english_name":"AMD Ryzen 5 5500X3D",
+    "cpu_mark":"20407",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"5500GT",
+    "english_name":"AMD Ryzen 5 5500GT",
+    "cpu_mark":"18894",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"5600",
+    "english_name":"AMD Ryzen 5 5600XT",
+    "cpu_mark":"22282",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"5600G",
+    "english_name":"AMD Ryzen 5 5600GT",
+    "cpu_mark":"20296",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"5600GT",
+    "english_name":"AMD Ryzen 5 5600GT",
+    "cpu_mark":"20296",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"5600X",
+    "english_name":"AMD Ryzen 5 5600XT",
+    "cpu_mark":"22282",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"5700G",
+    "english_name":"AMD Ryzen 7 5700G",
+    "cpu_mark":"24338",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"5950X",
+    "english_name":"AMD Ryzen 9 5950X",
+    "cpu_mark":"45335",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"6600H",
+    "english_name":"AMD Ryzen 5 6600H",
+    "cpu_mark":"18495",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"7400F",
+    "english_name":"AMD Ryzen 5 7400F",
+    "cpu_mark":"25584",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"7500F",
+    "english_name":"AMD Ryzen 5 7500F",
+    "cpu_mark":"26655",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"7600",
+    "english_name":"AMD Ryzen 5 7600X",
+    "cpu_mark":"28321",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"7600X",
+    "english_name":"AMD Ryzen 5 7600X",
+    "cpu_mark":"28321",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"7700",
+    "english_name":"AMD Ryzen 7 7700X",
+    "cpu_mark":"35591",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"7700X",
+    "english_name":"AMD Ryzen 7 7700X",
+    "cpu_mark":"35591",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"7800X3D",
+    "english_name":"Intel Core i7-7800X @ 3.50GHz",
+    "cpu_mark":"12959",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"7950X3D",
+    "english_name":"AMD Ryzen 9 7950X3D",
+    "cpu_mark":"62323",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"8400F",
+    "english_name":"AMD Ryzen 5 8400F",
+    "cpu_mark":"24506",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"8500G",
+    "english_name":"AMD Ryzen 5 8500G",
+    "cpu_mark":"21473",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"8600G",
+    "english_name":"AMD Ryzen 5 8600G",
+    "cpu_mark":"25227",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"8700F",
+    "english_name":"AMD Ryzen 7 8700F",
+    "cpu_mark":"31246",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"8700G",
+    "english_name":"AMD Ryzen 7 8700G",
+    "cpu_mark":"31675",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"8745HS",
+    "english_name":"AMD Ryzen 7 8745HS",
+    "cpu_mark":"29010",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"8845HS",
+    "english_name":"AMD Ryzen 7 PRO 8845HS",
+    "cpu_mark":"29093",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"9500F",
+    "english_name":"Intel Core i5-9500F @ 3.00GHz",
+    "cpu_mark":"9983",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"9600",
+    "english_name":"AMD Ryzen 5 9600X",
+    "cpu_mark":"29997",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"9600X",
+    "english_name":"AMD Ryzen 5 9600X",
+    "cpu_mark":"29997",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"9700X",
+    "english_name":"AMD Ryzen 7 9700X",
+    "cpu_mark":"37109",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"9800X3D",
+    "english_name":"Intel Core i7-9800X @ 3.80GHz",
+    "cpu_mark":"18125",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"9900X",
+    "english_name":"Intel Core i9-9900X @ 3.50GHz",
+    "cpu_mark":"21650",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"9900X3D",
+    "english_name":"Intel Core i9-9900X @ 3.50GHz",
+    "cpu_mark":"21650",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"9950X",
+    "english_name":"AMD Ryzen 9 9950X3D2",
+    "cpu_mark":"71585",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"9950X3D",
+    "english_name":"AMD Ryzen 9 9950X3D2",
+    "cpu_mark":"71585",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"A78AE",
+    "english_name":"ARM Cortex-A78AE 16 Core 0 MHz",
+    "cpu_mark":"9072",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"G6900",
+    "english_name":"Intel Celeron G6900",
+    "cpu_mark":"4455",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"G7400",
+    "english_name":"Intel Pentium Gold G7400",
+    "cpu_mark":"6712",
+    "source":"this_1.txt"
+  },
+  {
+    "korean_name":"i3-10100",
+    "english_name":"Intel Core i3-10100F @ 3.60GHz",
+    "cpu_mark":"8716",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i3-12100",
+    "english_name":"Intel Core i3-12100F",
+    "cpu_mark":"13978",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i3-12100F",
+    "english_name":"Intel Core i3-12100F",
+    "cpu_mark":"13978",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i3-13100",
+    "english_name":"Intel Core i3-13100F",
+    "cpu_mark":"14663",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i3-13100F",
+    "english_name":"Intel Core i3-13100F",
+    "cpu_mark":"14663",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i3-13100T",
+    "english_name":"Intel Core i3-13100T",
+    "cpu_mark":"12749",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i3-14100",
+    "english_name":"Intel Core i3-14100F",
+    "cpu_mark":"15384",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i3-14100F",
+    "english_name":"Intel Core i3-14100F",
+    "cpu_mark":"15384",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-1135G7",
+    "english_name":"Intel Core i5-1135G7 @ 2.40GHz",
+    "cpu_mark":"9400",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-12400",
+    "english_name":"[Dual CPU] Intel Core i5-12400F",
+    "cpu_mark":"19680",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-12400F",
+    "english_name":"[Dual CPU] Intel Core i5-12400F",
+    "cpu_mark":"19680",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-12500",
+    "english_name":"Intel Core i5-12500HL",
+    "cpu_mark":"23366",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-12600",
+    "english_name":"Intel Core i5-12600K",
+    "cpu_mark":"27572",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-12600KF",
+    "english_name":"Intel Core i5-12600KF",
+    "cpu_mark":"27565",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-1334U",
+    "english_name":"Intel Core i5-1334U",
+    "cpu_mark":"13278",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-13400",
+    "english_name":"Intel Core i5-13400E",
+    "cpu_mark":"27000",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-13400F",
+    "english_name":"Intel Core i5-13400F",
+    "cpu_mark":"25016",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-1340P",
+    "english_name":"Intel Core i5-1340P",
+    "cpu_mark":"18565",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-13420H",
+    "english_name":"Intel Core i5-13420H",
+    "cpu_mark":"17146",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-13500",
+    "english_name":"Intel Core i5-13500",
+    "cpu_mark":"31045",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-13500H",
+    "english_name":"Intel Core i5-13500HX",
+    "cpu_mark":"27869",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-13500T",
+    "english_name":"Intel Core i5-13500T",
+    "cpu_mark":"22644",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-13600K",
+    "english_name":"Intel Core i5-13600K",
+    "cpu_mark":"37605",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-13600KF",
+    "english_name":"Intel Core i5-13600KF",
+    "cpu_mark":"37413",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-14400",
+    "english_name":"Intel Core i5-14400F",
+    "cpu_mark":"25612",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-14400F",
+    "english_name":"Intel Core i5-14400F",
+    "cpu_mark":"25612",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-14400T",
+    "english_name":"Intel Core i5-14400T",
+    "cpu_mark":"20806",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-14500",
+    "english_name":"Intel Core i5-14500",
+    "cpu_mark":"31136",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i5-14600KF",
+    "english_name":"Intel Core i5-14600KF",
+    "cpu_mark":"38626",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-11700KF",
+    "english_name":"Intel Core i7-11700KF @ 3.60GHz",
+    "cpu_mark":"23823",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-12700",
+    "english_name":"Intel Core i7-12700K",
+    "cpu_mark":"34333",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-12700F",
+    "english_name":"Intel Core i7-12700F",
+    "cpu_mark":"30308",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-12700K",
+    "english_name":"Intel Core i7-12700K",
+    "cpu_mark":"34333",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-12700KF",
+    "english_name":"Intel Core i7-12700KF",
+    "cpu_mark":"34052",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-13620H",
+    "english_name":"Intel Core i7-13620H",
+    "cpu_mark":"23651",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-13700",
+    "english_name":"Intel Core i7-13700K",
+    "cpu_mark":"45759",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-13700F",
+    "english_name":"Intel Core i7-13700F",
+    "cpu_mark":"38110",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-13700H",
+    "english_name":"Intel Core i7-13700HX",
+    "cpu_mark":"32100",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-13700K",
+    "english_name":"Intel Core i7-13700K",
+    "cpu_mark":"45759",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-13700KF",
+    "english_name":"Intel Core i7-13700KF",
+    "cpu_mark":"45707",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-13700T",
+    "english_name":"Intel Core i7-13700T",
+    "cpu_mark":"27813",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-14700",
+    "english_name":"Intel Core i7-14700KF",
+    "cpu_mark":"52248",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-14700F",
+    "english_name":"Intel Core i7-14700F",
+    "cpu_mark":"41459",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i7-14700KF",
+    "english_name":"Intel Core i7-14700KF",
+    "cpu_mark":"52248",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i9-12900",
+    "english_name":"Intel Core i9-12900KS",
+    "cpu_mark":"43526",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i9-13900",
+    "english_name":"Intel Core i9-13900KS",
+    "cpu_mark":"60556",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i9-13900T",
+    "english_name":"Intel Core i9-13900T",
+    "cpu_mark":"42305",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i9-14900",
+    "english_name":"Intel Core i9-14900KS",
+    "cpu_mark":"60388",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i9-14900F",
+    "english_name":"Intel Core i9-14900F",
+    "cpu_mark":"46663",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i9-14900KF",
+    "english_name":"Intel Core i9-14900KF",
+    "cpu_mark":"58357",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"i9-9900K",
+    "english_name":"Intel Core i9-9900KS @ 4.00GHz",
+    "cpu_mark":"19387",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"J4025 (2.0GHz)",
+    "english_name":"Pentium Dual-Core T4500 @ 2.30GHz",
+    "cpu_mark":"955",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"N100 (1.0GHz)",
+    "english_name":"Pentium Dual-Core T4300 @ 2.10GHz",
+    "cpu_mark":"911",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"N150 (2.9GHz)",
+    "english_name":"Intel Core i5-11500H @ 2.90GHz",
+    "cpu_mark":"15689",
+    "source":"this.txt"
+  },
+  {
+    "korean_name":"N4505 (2.0GHz)",
+    "english_name":"Pentium Dual-Core T4500 @ 2.30GHz",
+    "cpu_mark":"955",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"N5105 (2.0GHz)",
+    "english_name":"Pentium Dual-Core T4500 @ 2.30GHz",
+    "cpu_mark":"955",
+    "source":"crawled"
+  },
+  {
+    "korean_name":"APPLE_M4_53",
+    "english_name":"Apple M4 10 Core",
+    "cpu_mark":"23713",
+    "source":"apple_m4"
+  },
+  {
+    "korean_name":"APPLE_M4_939",
+    "english_name":"Apple M4 10 Core",
+    "cpu_mark":"23713",
+    "source":"apple_m4"
+  },
+  {
+    "korean_name":"APPLE_M4_1812",
+    "english_name":"Apple M4 10 Core",
+    "cpu_mark":"23713",
+    "source":"apple_m4"
+  },
+  {
+    "korean_name":"APPLE_M4_3775",
+    "english_name":"Apple M4 Max 16 Core",
+    "cpu_mark":"44040",
+    "source":"apple_m4"
+  },
+  {
+    "korean_name":"285H",
+    "english_name":"Intel Core Ultra 9 285H",
+    "cpu_mark":"34429",
+    "source":"additional_data"
+  },
+  {
+    "korean_name":"5825U",
+    "english_name":"AMD Ryzen 7 5825U",
+    "cpu_mark":"18019",
+    "source":"additional_data"
+  },
+  {
+    "korean_name":"i3-1220P",
+    "english_name":"Intel Core i3-1220P",
+    "cpu_mark":"14460",
+    "source":"additional_data"
+  },
+  {
+    "korean_name":"225U",
+    "english_name":"Intel Core Ultra 5 225U",
+    "cpu_mark":"18364",
+    "source":"additional_data"
+  }
+]

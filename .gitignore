@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# 환경 설정 (비밀번호 포함)
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Vue
+node_modules/
+dist/
+
+# Gradle / Spring Boot
+.gradle/
+build/
+*.log
+
+# 대용량 파일 (별도 다운로드 필요)
+models/*.pth
+models/*.pkl
+data/dumps/
+data/images/
+data/vectors.json
+data/csv/
+
+# 임시 파일
+nul
+*.tmp
+.DS_Store
+Thumbs.db
+
+# 백업 파일
+*.zip

@@ -1,0 +1,374 @@
+[
+  {
+    "korean_name":"RTX 3050",
+    "english_name":"GeForce RTX 3050",
+    "matched_count":3,
+    "all_matches":"GeForce RTX 3050 Laptop GPU, GeForce RTX 3050 Ti Laptop GPU, GeForce RTX 3050"
+  },
+  {
+    "korean_name":"RX 6400",
+    "english_name":"Radeon RX 6400",
+    "matched_count":1,
+    "all_matches":"Radeon RX 6400"
+  },
+  {
+    "korean_name":"RX 6500 XT",
+    "english_name":"Radeon RX 6500 XT",
+    "matched_count":1,
+    "all_matches":"Radeon RX 6500 XT"
+  },
+  {
+    "korean_name":"GTX 1650",
+    "english_name":"GeForce GTX 1650",
+    "matched_count":6,
+    "all_matches":"GeForce GTX 1650 (Mobile), GeForce GTX 1650 Ti, GeForce GTX 1650, GeForce GTX 1650 SUPER, GeForce GTX 1650 Ti with Max-Q Design"
+  },
+  {
+    "korean_name":"GTX 1660 SUPER",
+    "english_name":"GeForce GTX 1660 SUPER",
+    "matched_count":1,
+    "all_matches":"GeForce GTX 1660 SUPER"
+  },
+  {
+    "korean_name":"RTX 3060",
+    "english_name":"GeForce RTX 3060",
+    "matched_count":3,
+    "all_matches":"GeForce RTX 3060, GeForce RTX 3060 Laptop GPU, GeForce RTX 3060 Ti"
+  },
+  {
+    "korean_name":"RX 580",
+    "english_name":"Radeon RX 580",
+    "matched_count":6,
+    "all_matches":"Radeon RX 580 2048SP, Radeon RX 580, Radeon RX 580X, Radeon Pro Radeon RX 580, Radeon Pro RX580"
+  },
+  {
+    "korean_name":"RX 6600",
+    "english_name":"Radeon RX 6600",
+    "matched_count":4,
+    "all_matches":"Radeon HD RX 6600 XT, Radeon RX 6600 XT, Radeon RX 6600M, Radeon RX 6600"
+  },
+  {
+    "korean_name":"RX 6700 XT",
+    "english_name":"Radeon RX 6700 XT",
+    "matched_count":1,
+    "all_matches":"Radeon RX 6700 XT"
+  },
+  {
+    "korean_name":"RTX 3090",
+    "english_name":"GeForce RTX 3090",
+    "matched_count":2,
+    "all_matches":"GeForce RTX 3090, GeForce RTX 3090 Ti"
+  },
+  {
+    "korean_name":"RTX 3060 Ti",
+    "english_name":"GeForce RTX 3060 Ti",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 3060 Ti"
+  },
+  {
+    "korean_name":"RTX 3070",
+    "english_name":"GeForce RTX 3070",
+    "matched_count":4,
+    "all_matches":"GeForce RTX 3070 Ti Laptop GPU, GeForce RTX 3070 Laptop GPU, GeForce RTX 3070, GeForce RTX 3070 Ti"
+  },
+  {
+    "korean_name":"RTX 2080 SUPER",
+    "english_name":"GeForce RTX 2080",
+    "matched_count":6,
+    "all_matches":"GeForce RTX 2080 (Mobile), GeForce RTX 2080 Ti, GeForce RTX 2080, GeForce RTX 2080 SUPER, GeForce RTX 2080 with Max-Q Design"
+  },
+  {
+    "korean_name":"M4 10 core",
+    "english_name":"Apple M4 10 Core",
+    "matched_count":1,
+    "all_matches":"Apple M4 10 Core"
+  },
+  {
+    "korean_name":"M4 16 core",
+    "english_name":"Apple M4 Max 16 Core",
+    "matched_count":1,
+    "all_matches":"Apple M4 Max 16 Core"
+  },
+  {
+    "korean_name":"660M",
+    "english_name":"GeForce GTX 660M",
+    "matched_count":1,
+    "all_matches":"GeForce GTX 660M"
+  },
+  {
+    "korean_name":"740M",
+    "english_name":"GeForce GT 740M",
+    "matched_count":1,
+    "all_matches":"GeForce GT 740M"
+  },
+  {
+    "korean_name":"760M",
+    "english_name":"GeForce GTX 760M",
+    "matched_count":1,
+    "all_matches":"GeForce GTX 760M"
+  },
+  {
+    "korean_name":"780M",
+    "english_name":"GeForce GTX 780M",
+    "matched_count":1,
+    "all_matches":"GeForce GTX 780M"
+  },
+  {
+    "korean_name":"UHD 600",
+    "english_name":"Intel UHD 600",
+    "matched_count":1,
+    "all_matches":"Intel UHD 600"
+  },
+  {
+    "korean_name":"UHD 630",
+    "english_name":"Intel UHD 630",
+    "matched_count":1,
+    "all_matches":"Intel UHD 630"
+  },
+  {
+    "korean_name":"UHD 710",
+    "english_name":"Intel UHD 710",
+    "matched_count":1,
+    "all_matches":"Intel UHD 710"
+  },
+  {
+    "korean_name":"UHD 730",
+    "english_name":"Intel UHD 730",
+    "matched_count":1,
+    "all_matches":"Intel UHD 730"
+  },
+  {
+    "korean_name":"UHD 770",
+    "english_name":"Intel UHD 770",
+    "matched_count":1,
+    "all_matches":"Intel UHD 770"
+  },
+  {
+    "korean_name":"Vega 8",
+    "english_name":"Radeon Vega 8",
+    "matched_count":1,
+    "all_matches":"Radeon Vega 8"
+  },
+  {
+    "korean_name":"RTX 4060",
+    "english_name":"GeForce RTX 4060",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 4060"
+  },
+  {
+    "korean_name":"RTX 4060 Ti",
+    "english_name":"GeForce RTX 4060 Ti",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 4060 Ti"
+  },
+  {
+    "korean_name":"RTX 4070",
+    "english_name":"GeForce RTX 4070",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 4070"
+  },
+  {
+    "korean_name":"RTX 4070 SUPER",
+    "english_name":"GeForce RTX 4070 SUPER",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 4070 SUPER"
+  },
+  {
+    "korean_name":"RTX 4070 Ti",
+    "english_name":"GeForce RTX 4070 Ti",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 4070 Ti"
+  },
+  {
+    "korean_name":"RTX 4070 Ti SUPER",
+    "english_name":"GeForce RTX 4070 Ti SUPER",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 4070 Ti SUPER"
+  },
+  {
+    "korean_name":"RTX 4080",
+    "english_name":"GeForce RTX 4080",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 4080"
+  },
+  {
+    "korean_name":"RTX 4080 SUPER",
+    "english_name":"GeForce RTX 4080 SUPER",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 4080 SUPER"
+  },
+  {
+    "korean_name":"RTX 5050",
+    "english_name":"GeForce RTX 5050",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 5050"
+  },
+  {
+    "korean_name":"RTX 5060",
+    "english_name":"GeForce RTX 5060",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 5060"
+  },
+  {
+    "korean_name":"RTX 5060 Ti",
+    "english_name":"GeForce RTX 5060 Ti 8GB",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 5060 Ti 8GB"
+  },
+  {
+    "korean_name":"RTX 5070",
+    "english_name":"GeForce RTX 5070",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 5070"
+  },
+  {
+    "korean_name":"RTX 5070 Ti",
+    "english_name":"GeForce RTX 5070 Ti",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 5070 Ti"
+  },
+  {
+    "korean_name":"RTX 5080",
+    "english_name":"GeForce RTX 5080",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 5080"
+  },
+  {
+    "korean_name":"RTX 5090",
+    "english_name":"GeForce RTX 5090",
+    "matched_count":1,
+    "all_matches":"GeForce RTX 5090"
+  },
+  {
+    "korean_name":"RX 6750 XT",
+    "english_name":"Radeon RX 6750 XT",
+    "matched_count":1,
+    "all_matches":"Radeon RX 6750 XT"
+  },
+  {
+    "korean_name":"RX 7600",
+    "english_name":"Radeon RX 7600",
+    "matched_count":1,
+    "all_matches":"Radeon RX 7600"
+  },
+  {
+    "korean_name":"RX 7700 XT",
+    "english_name":"Radeon RX 7700 XT",
+    "matched_count":1,
+    "all_matches":"Radeon RX 7700 XT"
+  },
+  {
+    "korean_name":"RX 7800 XT",
+    "english_name":"Radeon RX 7800 XT",
+    "matched_count":1,
+    "all_matches":"Radeon RX 7800 XT"
+  },
+  {
+    "korean_name":"RX 7900 GRE",
+    "english_name":"Radeon RX 7900 GRE",
+    "matched_count":1,
+    "all_matches":"Radeon RX 7900 GRE"
+  },
+  {
+    "korean_name":"RX 7900 XTX",
+    "english_name":"Radeon RX 7900 XTX",
+    "matched_count":1,
+    "all_matches":"Radeon RX 7900 XTX"
+  },
+  {
+    "korean_name":"RX 9060",
+    "english_name":"Radeon RX 9060",
+    "matched_count":1,
+    "all_matches":"Radeon RX 9060"
+  },
+  {
+    "korean_name":"RX 9060 XT",
+    "english_name":"Radeon RX 9060 XT",
+    "matched_count":1,
+    "all_matches":"Radeon RX 9060 XT"
+  },
+  {
+    "korean_name":"RX 9070",
+    "english_name":"Radeon RX 9070",
+    "matched_count":1,
+    "all_matches":"Radeon RX 9070"
+  },
+  {
+    "korean_name":"RX 9070 XT",
+    "english_name":"Radeon RX 9070 XT",
+    "matched_count":1,
+    "all_matches":"Radeon RX 9070 XT"
+  },
+  {
+    "korean_name":"890M",
+    "english_name":"Radeon 890M",
+    "matched_count":1,
+    "all_matches":"Radeon 890M"
+  },
+  {
+    "korean_name":"8060S",
+    "english_name":"Radeon 8060S",
+    "matched_count":1,
+    "all_matches":"Radeon 8060S"
+  },
+  {
+    "korean_name":"Arc 140T",
+    "english_name":"Intel Arc 140T",
+    "matched_count":1,
+    "all_matches":"Intel Arc 140T"
+  },
+  {
+    "korean_name":"Iris Xe 그래픽스",
+    "english_name":"Intel Iris Xe",
+    "matched_count":1,
+    "all_matches":"Intel Iris Xe"
+  },
+  {
+    "korean_name":"그래픽스 6",
+    "english_name":"Ryzen 3 Pro 4350G with Radeon Graphics",
+    "matched_count":1,
+    "all_matches":"Ryzen 3 Pro 4350G with Radeon Graphics"
+  },
+  {
+    "korean_name":"그래픽스 7",
+    "english_name":"Ryzen 5 5600G with Radeon Graphics",
+    "matched_count":1,
+    "all_matches":"Ryzen 5 5600G with Radeon Graphics"
+  },
+  {
+    "korean_name":"그래픽스 8",
+    "english_name":"Ryzen 7 5700G with Radeon Graphics",
+    "matched_count":1,
+    "all_matches":"Ryzen 7 5700G with Radeon Graphics"
+  },
+  {
+    "korean_name":"UHD 그래픽스",
+    "english_name":"Intel UHD Graphics",
+    "matched_count":1,
+    "all_matches":"Intel UHD Graphics"
+  },
+  {
+    "korean_name":"그래픽스 2",
+    "english_name":"Radeon 780M",
+    "matched_count":1,
+    "all_matches":"Radeon 780M"
+  },
+  {
+    "korean_name":"Arc 그래픽스",
+    "english_name":"Intel Arc",
+    "matched_count":1,
+    "all_matches":"Intel Arc"
+  },
+  {
+    "korean_name":"인텔 그래픽스",
+    "english_name":"Intel Graphics",
+    "matched_count":1,
+    "all_matches":"Intel Graphics"
+  },
+  {
+    "korean_name":"Ampere GPU",
+    "english_name":"NVIDIA A10",
+    "matched_count":1,
+    "all_matches":"NVIDIA A10"
+  }
+]

@@ -1,0 +1,232 @@
+<mxfile host="app.diagrams.net" agent="Claude" version="29.3.6">
+  <diagram id="subsystem-flow" name="서브시스템별 처리 흐름도">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;" value="서브시스템별 처리 흐름도" vertex="1">
+          <mxGeometry x="400" y="10" width="500" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;opacity=10;arcSize=2;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry x="30" y="50" width="460" height="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_title" parent="1" style="text;html=1;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#2d7600;" value="시스템 1 : AI 가격 예측" vertex="1">
+          <mxGeometry x="80" y="58" width="360" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_tech" parent="1" style="text;html=1;fontSize=10;align=center;fontColor=#82b366;" value="Flask (:5000) + EfficientNet + Selenium" vertex="1">
+          <mxGeometry x="80" y="82" width="360" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="다나와 상품 URL 입력" vertex="1">
+          <mxGeometry x="120" y="120" width="280" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Selenium 실시간 크롤링&lt;br&gt;&lt;i&gt;상품명, 스펙(JSON), 이미지, 현재가격 추출&lt;/i&gt;" vertex="1">
+          <mxGeometry x="100" y="185" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="rembg 이미지 배경 제거&lt;br&gt;&lt;i&gt;onnxruntime-gpu 가속&lt;/i&gt;" vertex="1">
+          <mxGeometry x="100" y="265" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="EfficientNet 4-모델 앙상블 예측&lt;br&gt;&lt;i&gt;efn2_base, v1, v2, v3 → 적정 가격 산출&lt;/i&gt;" vertex="1">
+          <mxGeometry x="100" y="345" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="KNN 가격 트렌드 분석&lt;br&gt;&lt;i&gt;카테고리별 가격 추세, 트렌드 방향 판단&lt;/i&gt;" vertex="1">
+          <mxGeometry x="100" y="425" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="매수/대기 판단&lt;br&gt;&lt;i&gt;예측가 vs 현재가 비교 → rec_type 산출&lt;/i&gt;" vertex="1">
+          <mxGeometry x="100" y="505" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fontSize=10;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="crawl_results 저장&lt;br&gt;&lt;i&gt;price_prediction DB&lt;/i&gt;" vertex="1">
+          <mxGeometry x="140" y="585" width="240" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_out" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="결과 출력&lt;br&gt;&lt;i&gt;적정가격 + 매수판단 + 가격차트&lt;/i&gt;" vertex="1">
+          <mxGeometry x="100" y="660" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_a1" edge="1" parent="1" source="s1_1" target="s1_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_a2" edge="1" parent="1" source="s1_2" target="s1_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_a3" edge="1" parent="1" source="s1_3" target="s1_4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_a4" edge="1" parent="1" source="s1_4" target="s1_5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_a5" edge="1" parent="1" source="s1_5" target="s1_6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_a6" edge="1" parent="1" source="s1_6" target="s1_db" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_a7" edge="1" parent="1" source="s1_db" target="s1_out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#82b366;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;opacity=10;arcSize=2;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry x="520" y="50" width="460" height="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_title" parent="1" style="text;html=1;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#9673a6;" value="시스템 2 : 이미지 유사도 검색" vertex="1">
+          <mxGeometry x="570" y="58" width="360" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_tech" parent="1" style="text;html=1;fontSize=10;align=center;fontColor=#9673a6;" value="CLIP ViT-B/32 + Weaviate (:8081)" vertex="1">
+          <mxGeometry x="570" y="82" width="360" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_phase1" parent="1" style="text;html=1;fontSize=11;fontStyle=5;align=center;fontColor=#9673a6;" value="[ 배치 인덱싱 ]" vertex="1">
+          <mxGeometry x="640" y="108" width="220" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;shadow=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="상품 이미지 파일 로드" vertex="1">
+          <mxGeometry x="610" y="135" width="280" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="CLIP ViT-B/32 벡터화&lt;br&gt;&lt;i&gt;이미지 → 512차원 벡터 변환&lt;/i&gt;" vertex="1">
+          <mxGeometry x="590" y="200" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_3" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fontSize=10;shadow=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Weaviate ProductImage 컬렉션에 저장&lt;br&gt;&lt;i&gt;product_id, image_path, vector[512]&lt;/i&gt;" vertex="1">
+          <mxGeometry x="590" y="280" width="320" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_phase2" parent="1" style="text;html=1;fontSize=11;fontStyle=5;align=center;fontColor=#9673a6;" value="[ 실시간 검색 ]" vertex="1">
+          <mxGeometry x="640" y="360" width="220" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;shadow=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="상품 선택 (product_code)" vertex="1">
+          <mxGeometry x="610" y="390" width="280" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="대상 상품의 벡터 조회&lt;br&gt;&lt;i&gt;get_vector_by_id(product_id)&lt;/i&gt;" vertex="1">
+          <mxGeometry x="590" y="455" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="코사인 유사도 검색&lt;br&gt;&lt;i&gt;Weaviate near_vector 쿼리&lt;/i&gt;" vertex="1">
+          <mxGeometry x="590" y="535" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;shadow=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="결과 출력&lt;br&gt;&lt;i&gt;유사 상품 Top-N (similarity, distance)&lt;/i&gt;" vertex="1">
+          <mxGeometry x="590" y="615" width="320" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_a1" edge="1" parent="1" source="s2_1" target="s2_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#9673a6;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_a2" edge="1" parent="1" source="s2_2" target="s2_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#9673a6;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_a4" edge="1" parent="1" source="s2_4" target="s2_5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#9673a6;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_a5" edge="1" parent="1" source="s2_5" target="s2_6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#9673a6;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_a6" edge="1" parent="1" source="s2_6" target="s2_7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#9673a6;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;opacity=10;arcSize=2;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry x="1010" y="50" width="560" height="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_title" parent="1" style="text;html=1;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#d6b656;" value="시스템 3 : 용도별 PC 추천" vertex="1">
+          <mxGeometry x="1080" y="58" width="420" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_tech" parent="1" style="text;html=1;fontSize=10;align=center;fontColor=#d6b656;" value="Spring Boot (:8083) + Ollama (:11434)" vertex="1">
+          <mxGeometry x="1080" y="82" width="420" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="사용 목적 선택&lt;br&gt;&lt;i&gt;OFFICE / DEV / GAME / DESIGN / AI&lt;/i&gt;" vertex="1">
+          <mxGeometry x="1100" y="120" width="380" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="UsageType 파싱 → 가중치 결정&lt;br&gt;&lt;i&gt;예: GAME → CPU 40%, GPU 60%, 내장GPU 제외&lt;/i&gt;" vertex="1">
+          <mxGeometry x="1080" y="200" width="310" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_weight" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fontSize=9;align=left;spacingLeft=6;fillColor=#fff2cc;strokeColor=#d6b656;" value="OFFICE: 70/30 (내장O)&lt;br&gt;DEV: 60/40 (내장O)&lt;br&gt;GAME: 40/60 (내장X)&lt;br&gt;DESIGN: 20/80 (내장X)&lt;br&gt;AI: 20/80 (내장X)" vertex="1">
+          <mxGeometry x="1410" y="195" width="145" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_3" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fontSize=10;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Desktop + CpuBenchmark + GpuBenchmark 조회&lt;br&gt;&lt;i&gt;danawa_new_db&lt;/i&gt;" vertex="1">
+          <mxGeometry x="1080" y="285" width="310" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="가중 점수 계산&lt;br&gt;&lt;i&gt;total = cpuScore × cpuWeight + gpuScore × gpuWeight&lt;/i&gt;" vertex="1">
+          <mxGeometry x="1080" y="375" width="380" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_5" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=10;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="내장 GPU 필터링&lt;br&gt;gpu_id IS NULL 제외" vertex="1">
+          <mxGeometry x="1165" y="455" width="190" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="총점 기준 정렬 → 상위 10선 선정" vertex="1">
+          <mxGeometry x="1100" y="565" width="380" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Ollama LLM 호출 (각 10건)&lt;br&gt;&lt;i&gt;WebClient → POST /api/generate&lt;/i&gt;&lt;br&gt;&lt;i&gt;model: exaone3.5:7.8b&lt;/i&gt;" vertex="1">
+          <mxGeometry x="1080" y="630" width="310" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_prompt" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fontSize=9;align=left;spacingLeft=6;fillColor=#fff2cc;strokeColor=#d6b656;" value="프롬프트 규칙:&lt;br&gt;- 수치 기반 2문장&lt;br&gt;- 과장/추측 금지&lt;br&gt;- 한국어 출력" vertex="1">
+          <mxGeometry x="1410" y="635" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="AI 추천 사유 생성 (한국어 2문장)&lt;br&gt;&lt;i&gt;AiReasonService → 각 항목별 사유 텍스트&lt;/i&gt;" vertex="1">
+          <mxGeometry x="1080" y="720" width="380" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="RecommendationFacadeService&lt;br&gt;&lt;i&gt;추천 결과 + AI 사유 통합 → JSON 응답&lt;/i&gt;" vertex="1">
+          <mxGeometry x="1080" y="800" width="380" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_out" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fontStyle=1;shadow=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="결과 출력&lt;br&gt;&lt;i&gt;추천 PC 10선 카드 (PC명, 점수, AI 사유)&lt;/i&gt;" vertex="1">
+          <mxGeometry x="1100" y="880" width="380" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_card" parent="1" style="rounded=1;whiteSpace=wrap;html=1;shadow=1;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry x="1140" y="960" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_card_t" parent="1" style="text;html=1;fontSize=10;fontStyle=1;align=center;" value="삼성 DM500TCA-A58A" vertex="1">
+          <mxGeometry x="1165" y="968" width="250" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_card_s" parent="1" style="text;html=1;fontSize=9;align=center;" value="CPU: 28,500 | GPU: 19,200 | &lt;b&gt;Total: 21,990&lt;/b&gt;" vertex="1">
+          <mxGeometry x="1155" y="990" width="270" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_card_r" parent="1" style="text;html=1;fontSize=9;align=center;fontStyle=2;" value="&quot;이 제품은 고성능 GPU를 탑재하여&lt;br&gt;게임 환경에 최적화되어 있습니다.&quot;" vertex="1">
+          <mxGeometry x="1155" y="1012" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a1" edge="1" parent="1" source="s3_1" target="s3_2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a2" edge="1" parent="1" source="s3_2" target="s3_3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a3" edge="1" parent="1" source="s3_3" target="s3_4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a4" edge="1" parent="1" source="s3_4" target="s3_5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a5" edge="1" parent="1" source="s3_5" target="s3_6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a6" edge="1" parent="1" source="s3_6" target="s3_7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a7" edge="1" parent="1" source="s3_7" target="s3_8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a8" edge="1" parent="1" source="s3_8" target="s3_9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a9" edge="1" parent="1" source="s3_9" target="s3_out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_a10" edge="1" parent="1" source="s3_out" target="s3_card" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=1;dashed=1;strokeColor=#d6b656;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#999999;" value="" vertex="1">
+          <mxGeometry x="30" y="1080" width="460" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_t" parent="1" style="text;html=1;fontSize=10;fontStyle=1;align=left;" value="범례" vertex="1">
+          <mxGeometry x="45" y="1083" width="50" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg1" parent="1" style="rounded=1;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry x="45" y="1104" width="16" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="leg1t" parent="1" style="text;html=1;fontSize=9;align=left;" value="시스템 1 : AI 가격 예측" vertex="1">
+          <mxGeometry x="66" y="1100" width="140" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg2" parent="1" style="rounded=1;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry x="45" y="1122" width="16" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="leg2t" parent="1" style="text;html=1;fontSize=9;align=left;" value="시스템 2 : 이미지 유사도 검색" vertex="1">
+          <mxGeometry x="66" y="1118" width="170" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg3" parent="1" style="rounded=1;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry x="45" y="1140" width="16" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="leg3t" parent="1" style="text;html=1;fontSize=9;align=left;" value="시스템 3 : 용도별 PC 추천" vertex="1">
+          <mxGeometry x="66" y="1136" width="160" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg4t" parent="1" style="text;html=1;fontSize=9;align=left;" value="── 처리 흐름 &amp;nbsp;&amp;nbsp; - - - 참조/출력 &amp;nbsp;&amp;nbsp; ◇ 조건 분기 &amp;nbsp;&amp;nbsp; ▱ DB 조회/저장" vertex="1">
+          <mxGeometry x="250" y="1104" width="230" height="16" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
